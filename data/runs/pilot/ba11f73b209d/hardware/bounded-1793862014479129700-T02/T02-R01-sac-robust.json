@@ -1,0 +1,207 @@
+{
+  "id": "T02-R01-sac-robust",
+  "board_id": "T02",
+  "repeat": 1,
+  "family": "sac",
+  "variant": "robust",
+  "supplemental_pilot": true,
+  "robust_strategy": "causal_bounded_thermal_correction",
+  "candidate_revision": "1793862014479129700",
+  "candidate_snapshot": {
+    "development_sha256": "a0d3613e617d3fb71f911a300e041054844001af8d28f07c051300bdec73bed4",
+    "adapter_sha256": "7a81fb6ddac69fa773051e9502be47c37f780a4a811d40341f7f47a1272e29a9",
+    "fit_sha256": "0bc53748738c479513830392be352348b6c916cbf8c1f96984ba9412663a8930",
+    "config_sha256": "d2008c30680c77cc6c8cb96d293ae92b618d1c2ced75bf87678cc7e887ec0c1f"
+  },
+  "independent_evaluation_sha256": "4bf5b7eba45335d2689f6713d4bf5fd9ba3ecc8f183e9cd49723884a83701c2a",
+  "gain_range_c_per_pct": [
+    0.640135584315506,
+    0.8147180164015531
+  ],
+  "phase": "pilot",
+  "backend": "hardware",
+  "status": "complete",
+  "started_utc": "2026-11-05T09:57:38.685538+00:00",
+  "duration_s": 1700,
+  "sample_s": 1.0,
+  "reference_c": 40.8,
+  "protocol_sha256": "ba11f73b209d41ba19a1a94d1449a68f1e996c1bd71ebf51043557d79090cbd6",
+  "attempt": 1,
+  "rows": 1701,
+  "control_started": true,
+  "python": "3.12.9",
+  "simulation": null,
+  "connection": {
+    "port": "COM5",
+    "physical_label": "T02",
+    "usb_serial": null,
+    "usb_vid": 9025,
+    "usb_pid": 32822,
+    "windows_port_instance": "WUART",
+    "identity_method": "Etiqueta T02 confirmada por el usuario en esta sesión; puerto USB compartido"
+  },
+  "firmware": "TCLab Firmware 1.4.3 Arduino Leonardo/Micro",
+  "heater_power": {
+    "mode": "firmware_native",
+    "P1": null,
+    "P2": null,
+    "pwm_verified": false,
+    "note": "Se conserva escala nativa del firmware; Q1/Q2 en porcentaje, no watts"
+  },
+  "precheck_samples_c": [
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ],
+    [
+      29.93,
+      30.25
+    ]
+  ],
+  "precheck_diagnostics": {
+    "method": "window_means",
+    "n_samples": 31,
+    "sensors": [
+      {
+        "span_c": 0.0,
+        "first_window_mean_c": 29.93,
+        "last_window_mean_c": 29.93,
+        "mean_drift_c": 0.0
+      },
+      {
+        "span_c": 0.0,
+        "first_window_mean_c": 30.25,
+        "last_window_mean_c": 30.25,
+        "mean_drift_c": 0.0
+      }
+    ],
+    "stable": true
+  },
+  "initial_T2_c": 30.25,
+  "initial_temperature_c": 29.93,
+  "last_observed_T1_c": 41.21,
+  "last_observed_T2_c": 35.73,
+  "last_command_pct": 18.76431405544281,
+  "last_time_s": 1700.01,
+  "actual_duration_s": 1700.01,
+  "csv_sha256": "f1df34f0e48e153445b56f39008458426994e33d316aefc1dabb746a86178d65",
+  "finished_utc": "2026-11-05T10:26:37.477434+00:00",
+  "correction_active": false,
+  "estimated_gain_c_per_pct": 0.6218775891797494
+}

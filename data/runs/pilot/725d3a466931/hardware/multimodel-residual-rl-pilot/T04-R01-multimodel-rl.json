@@ -1,0 +1,185 @@
+{
+  "id": "T04-R01-multimodel-rl",
+  "board_id": "T04",
+  "repeat": 1,
+  "family": "multimodel",
+  "variant": "rl",
+  "controller": "frozen-bounded-residual",
+  "actor_sha256": "7621fd41afd5ec7a716ff897d1867ea0b8987daded2c4e669d7321cce02c5172",
+  "phase": "pilot",
+  "backend": "hardware",
+  "status": "rejected_precheck",
+  "started_utc": "2026-11-22T04:18:28.160809+00:00",
+  "duration_s": 1700,
+  "sample_s": 1.0,
+  "reference_c": 40.8,
+  "protocol_sha256": "725d3a466931eb0ecc756e0e6c1f74d0c420212258b2e9272fd1efa5e24444aa",
+  "attempt": 1,
+  "rows": 0,
+  "control_started": false,
+  "python": "3.12.9",
+  "simulation": null,
+  "connection": {
+    "port": "COM5",
+    "physical_label": "T04",
+    "usb_serial": "WUART",
+    "usb_vid": 9025,
+    "usb_pid": 32822,
+    "description": "Arduino Leonardo (COM5)"
+  },
+  "firmware": "TCLab Firmware 1.4.3 Arduino Leonardo/Micro",
+  "heater_power": {
+    "mode": "firmware_native",
+    "P1": null,
+    "P2": null,
+    "pwm_verified": false,
+    "note": "Se conserva escala nativa del firmware; Q1/Q2 en porcentaje, no watts"
+  },
+  "precheck_samples_c": [
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.86,
+      32.19
+    ],
+    [
+      31.86,
+      32.19
+    ],
+    [
+      31.86,
+      32.19
+    ],
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.86,
+      32.19
+    ],
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.54,
+      33.48
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      32.19
+    ],
+    [
+      31.86,
+      32.19
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.86,
+      31.54
+    ],
+    [
+      31.86,
+      32.19
+    ],
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.86,
+      32.19
+    ],
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.86,
+      31.86
+    ],
+    [
+      31.86,
+      31.54
+    ],
+    [
+      31.54,
+      32.19
+    ],
+    [
+      31.86,
+      31.54
+    ]
+  ],
+  "precheck_diagnostics": {
+    "method": "window_means",
+    "n_samples": 31,
+    "sensors": [
+      {
+        "span_c": 0.3200000000000003,
+        "first_window_mean_c": 31.796,
+        "last_window_mean_c": 31.828,
+        "mean_drift_c": 0.03200000000000003
+      },
+      {
+        "span_c": 1.9399999999999977,
+        "first_window_mean_c": 32.153999999999996,
+        "last_window_mean_c": 31.895,
+        "mean_drift_c": -0.2589999999999968
+      }
+    ],
+    "stable": false
+  },
+  "error": "ValueError: Esperar: la temperatura aún no es estable; ver precheck_diagnostics",
+  "finished_utc": "2026-11-22T04:19:06.794427+00:00"
+}

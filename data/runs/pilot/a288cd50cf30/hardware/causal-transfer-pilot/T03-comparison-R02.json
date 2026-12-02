@@ -1,0 +1,106 @@
+{
+  "board": "T03",
+  "pairs": 1,
+  "reference_information": "current_setpoint_only",
+  "initial_difference_c": 0.3200000000000003,
+  "common_end_s": 1700.0,
+  "blocks": {
+    "full": {
+      "ISE_C2_s": {
+        "PI": 4960.66881760006,
+        "adaptive": 4446.804816000015,
+        "reduction_pct": 10.358764523382325
+      },
+      "IAE_C_s": {
+        "PI": 1545.2526400000138,
+        "adaptive": 1389.314879999999,
+        "reduction_pct": 10.091408742069085
+      },
+      "overshoot_C": {
+        "PI": 1.0600000000000023,
+        "adaptive": 1.3800000000000026,
+        "reduction_pct": -30.18867924528299
+      },
+      "control_TV_pct": {
+        "PI": 633.1170230817198,
+        "adaptive": 979.9486756699151,
+        "reduction_pct": -54.78160275962567
+      },
+      "control_integral_pct_s": {
+        "PI": 26611.102485064905,
+        "adaptive": 23259.48063861596,
+        "reduction_pct": 12.594825217519611
+      }
+    },
+    "P1": {
+      "ISE_C2_s": {
+        "PI": 1721.651878800028,
+        "adaptive": 1263.5731820000155,
+        "reduction_pct": 26.60692921958696
+      },
+      "IAE_C_s": {
+        "PI": 436.5256400000046,
+        "adaptive": 393.9935600000015,
+        "reduction_pct": 9.743317712105682
+      },
+      "overshoot_C": {
+        "PI": 1.0600000000000023,
+        "adaptive": 1.3800000000000026,
+        "reduction_pct": -30.18867924528299
+      },
+      "control_TV_pct": {
+        "PI": 175.66382096069887,
+        "adaptive": 346.6047817545574,
+        "reduction_pct": -97.3114212471235
+      },
+      "control_integral_pct_s": {
+        "PI": 8360.893055670587,
+        "adaptive": 7612.1391896413215,
+        "reduction_pct": 8.955429294977534
+      }
+    },
+    "P2": {
+      "ISE_C2_s": {
+        "PI": 3239.0169388000318,
+        "adaptive": 3183.2316339999998,
+        "reduction_pct": 1.7222912338550111
+      },
+      "IAE_C_s": {
+        "PI": 1108.7270000000092,
+        "adaptive": 995.3213199999975,
+        "reduction_pct": 10.228458403196704
+      },
+      "overshoot_C": {
+        "PI": 0.8200000000000003,
+        "adaptive": 0.5,
+        "reduction_pct": 39.02439024390246
+      },
+      "control_TV_pct": {
+        "PI": 457.44910355583073,
+        "adaptive": 632.636562057515,
+        "reduction_pct": -38.29660111691595
+      },
+      "control_integral_pct_s": {
+        "PI": 18250.209429394316,
+        "adaptive": 15647.341448974641,
+        "reduction_pct": 14.262126637447892
+      }
+    }
+  },
+  "trials": {
+    "robust": {
+      "file": "T03-R02-pi-robust.csv",
+      "sha256": "2e74dfa2e612132730460166ae2d1772818e6ddc611ff368ba8bde3ecfe22a4a",
+      "firmware": "TCLab Firmware 1.4.3 Arduino Leonardo/Micro",
+      "initial_temperature_c": 34.44,
+      "peak_T1_c": 44.43
+    },
+    "baseline": {
+      "file": "T03-R02-pi-baseline.csv",
+      "sha256": "7ec39417dec0e0a35d87a741af677ce1ae58d233b4de08b8a85f9f8c300a66a1",
+      "firmware": "TCLab Firmware 1.4.3 Arduino Leonardo/Micro",
+      "initial_temperature_c": 34.12,
+      "peak_T1_c": 44.76
+    }
+  }
+}

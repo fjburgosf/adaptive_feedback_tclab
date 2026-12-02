@@ -1,0 +1,20 @@
+{
+  "id": "T04-R01-nmpc-baseline",
+  "board_id": "T04",
+  "repeat": 1,
+  "family": "nmpc",
+  "variant": "baseline",
+  "phase": "pilot",
+  "backend": "hardware",
+  "status": "started",
+  "started_utc": "2026-11-20T14:01:55.597398+00:00",
+  "duration_s": 1700,
+  "sample_s": 1.0,
+  "reference_c": 40.8,
+  "protocol_sha256": "ba11f73b209d41ba19a1a94d1449a68f1e996c1bd71ebf51043557d79090cbd6",
+  "attempt": 1,
+  "rows": 0,
+  "control_started": false,
+  "python": "3.12.9",
+  "simulation": null
+}

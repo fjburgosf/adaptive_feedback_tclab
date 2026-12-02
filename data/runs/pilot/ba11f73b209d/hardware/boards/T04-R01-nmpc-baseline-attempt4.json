@@ -1,0 +1,190 @@
+{
+  "id": "T04-R01-nmpc-baseline",
+  "board_id": "T04",
+  "repeat": 1,
+  "family": "nmpc",
+  "variant": "baseline",
+  "phase": "pilot",
+  "backend": "hardware",
+  "status": "complete",
+  "started_utc": "2026-11-20T14:11:51.221746+00:00",
+  "duration_s": 1700,
+  "sample_s": 1.0,
+  "reference_c": 40.8,
+  "protocol_sha256": "ba11f73b209d41ba19a1a94d1449a68f1e996c1bd71ebf51043557d79090cbd6",
+  "attempt": 4,
+  "rows": 1701,
+  "control_started": true,
+  "python": "3.12.9",
+  "simulation": null,
+  "connection": {
+    "port": "COM5",
+    "physical_label": "T04",
+    "usb_serial": "WUART",
+    "usb_vid": 9025,
+    "usb_pid": 32822,
+    "description": "Arduino Leonardo (COM5)"
+  },
+  "firmware": "TCLab Firmware 1.4.3 Arduino Leonardo/Micro",
+  "heater_power": {
+    "mode": "firmware_native",
+    "P1": null,
+    "P2": null,
+    "pwm_verified": false,
+    "note": "Se conserva escala nativa del firmware; Q1/Q2 en porcentaje, no watts"
+  },
+  "precheck_samples_c": [
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.22
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.22
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.22
+    ],
+    [
+      31.54,
+      31.22
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.86
+    ],
+    [
+      31.54,
+      31.54
+    ],
+    [
+      31.54,
+      31.54
+    ]
+  ],
+  "precheck_diagnostics": {
+    "method": "window_means",
+    "n_samples": 31,
+    "sensors": [
+      {
+        "span_c": 0.0,
+        "first_window_mean_c": 31.54,
+        "last_window_mean_c": 31.54,
+        "mean_drift_c": 0.0
+      },
+      {
+        "span_c": 0.6400000000000006,
+        "first_window_mean_c": 31.636,
+        "last_window_mean_c": 31.7,
+        "mean_drift_c": 0.06400000000000006
+      }
+    ],
+    "stable": true
+  },
+  "initial_T2_c": 31.54,
+  "initial_temperature_c": 31.54,
+  "last_observed_T1_c": 42.82,
+  "last_observed_T2_c": 37.67,
+  "last_command_pct": 15.531620604653671,
+  "last_time_s": 1700.0,
+  "actual_duration_s": 1700.0,
+  "csv_sha256": "51df1122a7ff7996c2754e49d40a96ef88a3071862d3b8cee11fccdbc391aa4e",
+  "finished_utc": "2026-11-20T14:40:50.010858+00:00"
+}

@@ -1,0 +1,166 @@
+{
+  "id": "T04-R01-td3pi-residual",
+  "board_id": "T04",
+  "repeat": 1,
+  "family": "td3pi",
+  "variant": "residual",
+  "controller": "td3-r2-bounded-residual-on-pi",
+  "actor_sha256": "df2c2a5cd54293b0fde7585a3b5904dab298f7c5067d137db9d19d8aad1d78e2",
+  "phase": "pilot",
+  "backend": "hardware",
+  "status": "rejected_precheck",
+  "started_utc": "2026-11-22T08:20:17.244627+00:00",
+  "duration_s": 1700,
+  "sample_s": 1.0,
+  "reference_c": 40.8,
+  "protocol_sha256": "20f15801f7e1ed885c738c882649fc834d1f0da36ff3d48506a8a32fbc1647fb",
+  "attempt": 4,
+  "rows": 0,
+  "control_started": false,
+  "python": "3.12.9",
+  "simulation": null,
+  "connection": {
+    "port": "COM5",
+    "physical_label": "T04",
+    "usb_serial": "WUART",
+    "usb_vid": 9025,
+    "usb_pid": 32822,
+    "description": "Arduino Leonardo (COM5)"
+  },
+  "firmware": "TCLab Firmware 1.4.3 Arduino Leonardo/Micro",
+  "heater_power": {
+    "mode": "firmware_native",
+    "P1": null,
+    "P2": null,
+    "pwm_verified": false,
+    "note": "Se conserva escala nativa del firmware; Q1/Q2 en porcentaje, no watts"
+  },
+  "precheck_samples_c": [
+    [
+      32.51,
+      33.15
+    ],
+    [
+      32.51,
+      32.83
+    ],
+    [
+      32.19,
+      32.83
+    ],
+    [
+      32.19,
+      32.83
+    ],
+    [
+      32.51,
+      32.51
+    ],
+    [
+      32.51,
+      32.83
+    ],
+    [
+      32.51,
+      32.83
+    ],
+    [
+      32.19,
+      33.15
+    ],
+    [
+      32.51,
+      32.83
+    ],
+    [
+      32.51,
+      32.83
+    ],
+    [
+      32.51,
+      32.83
+    ],
+    [
+      32.51,
+      32.83
+    ],
+    [
+      32.51,
+      32.83
+    ],
+    [
+      32.51,
+      32.51
+    ],
+    [
+      32.51,
+      32.51
+    ],
+    [
+      32.19,
+      33.15
+    ],
+    [
+      32.51,
+      33.15
+    ],
+    [
+      32.19,
+      34.44
+    ],
+    [
+      32.51,
+      33.15
+    ],
+    [
+      32.19,
+      32.83
+    ],
+    [
+      32.51,
+      32.83
+    ],
+    [
+      32.19,
+      32.83
+    ],
+    [
+      32.19,
+      32.51
+    ],
+    [
+      32.19,
+      32.83
+    ],
+    [
+      32.19,
+      32.51
+    ],
+    [
+      32.19,
+      32.83
+    ],
+    [
+      32.19,
+      32.51
+    ],
+    [
+      32.19,
+      32.83
+    ],
+    [
+      32.19,
+      32.83
+    ],
+    [
+      32.19,
+      32.83
+    ],
+    [
+      32.19,
+      32.83
+    ]
+  ],
+  "error": "ValueError: Los sensores no están en equilibrio térmico inicial",
+  "finished_utc": "2026-11-22T08:20:51.355615+00:00"
+}
