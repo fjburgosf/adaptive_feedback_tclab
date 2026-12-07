@@ -2,13 +2,14 @@
 
 Analysis code and experimental records for the article *Separating a learned residual from adaptive multimodel feedback in delayed temperature tracking on TCLab* (B. J. Salas Altahona, J. Ceballos and F. J. Burgos Flórez; Escuela de Pregrado, Dirección Académica, Vicerrectoría de Sede, Universidad Nacional de Colombia, Sede La Paz, Cesar, Colombia).
 
-The repository reproduces every table and figure of the article and its supplementary material from the simulation results, hardware traces and acquisition metadata of the study. Each value reported in the article is checked by an assertion in the script, and the eight complete T04 traces are checked against the SHA-256 hashes stored in their run metadata.
+The repository reproduces every table and figure of the article, and the additional tables of `extended_methods.md`, from the simulation results, hardware traces and acquisition metadata of the study. Each value reported in the article is checked by an assertion in the script, and the eight complete T04 traces are checked against the SHA-256 hashes stored in their run metadata.
 
 ## Contents
 
 | Path | Content |
 | --- | --- |
-| `reproduce_results.py` | Recomputes Tables 1–5, Supplementary Tables S1–S12 and Figures 1–4. |
+| `reproduce_results.py` | Recomputes Tables 1–5 and Figures 1–4 of the article and the additional Tables A1–A12. |
+| `extended_methods.md` | Extended methods (observer and residual policy, simulator, identification, reference controllers, outcome conventions) and additional Tables A1–A12. |
 | `data/` | Records used by the script (all inputs are inside this folder). |
 | `output/` | Created when the script runs: `tables/` (one CSV per table), `tables.json` and `figures/` (EPS and PNG). |
 
@@ -41,20 +42,20 @@ The script reads `data/` by default. Set `TCLAB_DATA` to read the same layout fr
 
 ## Correspondence with the article
 
-| Output | Article |
+| Output | Article or extended methods |
 | --- | --- |
 | `Table_1.csv`, `Figure_1` | Complete-pair comparisons in the 500 s constant-setpoint evaluations |
-| `Table_2.csv`, `Figure_2`, `Table_S2.csv` | 1700 s simulations across seven thermal scenarios |
-| `Table_3.csv`, `Figure_3`, `Table_S4.csv` | Hardware pairs of original and modified controllers on T01, T02 and T04 |
+| `Table_2.csv`, `Figure_2`, `Table_A2.csv` | 1700 s simulations across seven thermal scenarios |
+| `Table_3.csv`, `Figure_3`, `Table_A4.csv` | Hardware pairs of original and modified controllers on T01, T02 and T04 |
 | `Table_4.csv`, `Figure_4` | Complete T04 runs, including the multimodel controller with and without the residual |
-| `Table_5.csv`, `Table_S5.csv`, `Table_S6.csv` | Identified models and simulated tracking on each model |
-| `Table_S1.csv`, `Table_S3.csv` | Simulated scenarios and effect of enabling the residual in the three simulation banks |
-| `Table_S7.csv` | 500 s common cohort of the development campaign |
-| `Table_S8.csv` | 600 s baseline development campaign |
-| `Table_S9.csv` | Thermal-condition indicators of the T04 runs (holding command and passive cooling) |
-| `Table_S10.csv` | Paired bootstrap intervals and sign tests for the simulated comparisons |
-| `Table_S11.csv` | Acquisition attempts of the T04 campaign |
-| `Table_S12.csv` | Computation and sampling times of the complete T04 runs |
+| `Table_5.csv`, `Table_A5.csv`, `Table_A6.csv` | Identified models and simulated tracking on each model |
+| `Table_A1.csv`, `Table_A3.csv` | Simulated scenarios and effect of enabling the residual in the three simulation banks |
+| `Table_A7.csv` | 500 s common cohort of the development campaign |
+| `Table_A8.csv` | 600 s baseline development campaign |
+| `Table_A9.csv` | Thermal-condition indicators of the T04 runs (holding command and passive cooling) |
+| `Table_A10.csv` | Paired bootstrap intervals and sign tests for the simulated comparisons |
+| `Table_A11.csv` | Acquisition attempts of the T04 campaign |
+| `Table_A12.csv` | Computation and sampling times of the complete T04 runs |
 
 ## Contact
 

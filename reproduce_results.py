@@ -1,4 +1,4 @@
-"""Reproduce the tables and figures of the article from the archived TCLab records.
+"""Reproduce the tables and figures of the article and the additional tables of extended_methods.md.
 
 Run from the repository root:  python reproduce_results.py
 Inputs are read from data/ (or from the directory in TCLAB_DATA). Outputs are written to output/.
@@ -364,7 +364,7 @@ make_table("tabs8","Table S8. Tracking and actuator activity in the 600 s baseli
            [[lab,*[baseline600_values(source,m,metric) for metric in ("ISE","TV") for source in ("simulation","reported_hardware")]]
             for m,lab in [("pi","PI"),("nmpc","NMPC"),("sac","SAC"),("hybrid","NMPC–SAC")]],
            "Mean ± sample standard deviation of four replicates for each condition and source. ISE is in °C²·s and TV in percentage points. Hardware designation follows the campaign record, which does not identify the physical unit of each trial.")
-# Thermal-condition indicators for the T04 pilot (Supplementary Table S9).
+# Thermal-condition indicators for the T04 pilot (Table A9).
 # The command needed to hold a temperature and the passive cooling rate depend on the plant
 # and its surroundings, not on the controller, so they indicate run-to-run thermal differences.
 def trace_array(path):
@@ -418,7 +418,7 @@ make_table("tabs9","Table S9. Thermal-condition indicators in the complete T04 r
 print(f"Hold Q1 change with residual {hold_change:.2f}%; other runs {min(others):.2f}-{max(others):.2f}%")
 print(f"Passive cooling 1105-1205 s at Q1=0: zero residual {cooling['multimodel']:.2f} C, residual {cooling['multimodel-rl']:.2f} C")
 print("T02 identical-policy pair (ISE full, ISE 500-1700, command, hold Q1):",[f"{x:+.2f}%" for x in sp], "hold T1", [f"{same_policy[v][4]:.2f}" for v in ("baseline","robust")])
-# Paired uncertainty of the simulated comparisons (Supplementary Table S10).
+# Paired uncertainty of the simulated comparisons (Table A10).
 # Matched benchmark: 7 scenarios x 5 noise realizations; the bootstrap resamples realizations within each
 # scenario and keeps equal scenario weights. Reserved banks: 20 independent cases, resampled as pairs.
 rng=np.random.default_rng(20261201)
@@ -468,7 +468,7 @@ make_table("tabs10","Table S10. Paired comparisons of ISE in the simulated banks
            [2.2,.75,1.05,.85,1.05,.6,.6],s10,
            "Changes are relative to the second controller. The mean change uses the ratio of mean ISE (equal scenario weights in the matched benchmark). The matched-benchmark interval resamples the five noise realizations within each of the seven fixed scenarios (so it reflects measurement-noise variation only), and the reserve intervals resample the 20 cases (10,000 bootstrap replicates). Two-sided exact sign test on the number of pairs with lower ISE.")
 
-# Trial flow of the T04 campaign (Supplementary Table S11), from the metadata of every acquisition attempt.
+# Trial flow of the T04 campaign (Table A11), from the metadata of every acquisition attempt.
 flow_dirs=[data_root/"runs/pilot/ba11f73b209d/hardware/boards",data_root/"runs/pilot/725d3a466931/hardware",
            data_root/"runs/pilot/f59197deb4a8/hardware/multimodel-residual-rl-pilot",data_root/"runs/pilot/20f15801f7e1/hardware/td3-pi-r2-pilot"]
 flow=defaultdict(list)
@@ -499,7 +499,7 @@ make_table("tabs11","Table S11. Acquisition attempts in the T04 campaign.",
            [2.1,.75,.9,.95,.75,1.45],s11,
            "Precheck rejections occurred before heating, when the temperatures were not stable or the two sensors were not in equilibrium. No complete 1700 s run was discarded. The TD3-on-PI trial stopped when T2 reached 51.85 °C.")
 
-# Computation time on T04 (Supplementary Table S12).
+# Computation time on T04 (Table A12).
 s12=[]
 for m in method_order:
     f=phys[m]["metrics"]["full"]
@@ -513,6 +513,9 @@ make_table("tabs12","Table S12. Computation and sampling times in the complete T
 tables["tabs5b"]["label"]=tables["tabs5b"]["label"].replace("S5a.","S6.")
 tables["tabs6"]["label"]=tables["tabs6"]["label"].replace("S6.","S7.")
 paper_tables={k:v for k,v in tables.items() if k.startswith("main_") or k.startswith("tabs")}
+for key,t in paper_tables.items():
+    if key.startswith("tabs"):
+        t["label"]=t["label"].replace("Table S","Table A",1)   # additional tables of extended_methods.md
 (output/"tables.json").write_text(json.dumps(paper_tables,ensure_ascii=False,indent=2),encoding="utf8")
 table_dir=output/"tables"
 table_dir.mkdir(exist_ok=True)
